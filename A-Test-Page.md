@@ -29,3 +29,6 @@ To check the weather using the National Weather Service, complete the following 
 2. Type your ZIP code in the box below 'Local forecast by "City, St" or ZIP code' (which reads "Enter Location...").
 3. Click the "Go" button.
 4. Note the current conditions, Extended Forecast, Detailed Forecast, and Additional Forecasts and Information, as well as the weather and satellite graphics.
+
+# Acknowledgement
+This GitHub wiki was created as part of a Udemy course taught by [Jordan Stanchev](mailto:jordan.stanchev@jpdocu.com).
