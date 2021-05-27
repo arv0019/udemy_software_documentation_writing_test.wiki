@@ -8,7 +8,15 @@ Instructions are as follows:
 1. Define the deliverable.
 1. Develop the asset.
 1. Publish the asset.
-
+## Things To Remember
 However, keep these things in mind:
 * Markdown requires space between the Markup language and the plain text.
 * White space is often ignored.
+# Checking Weather Conditions
+## Using the National Weather Service
+To check the weather using the National Weather Service, complete the following steps:
+1. Open a web browser (e.g., Chrome, Firefox, Safari, Edge).
+1. Type [weather.gov](https://www.weather.gov/) in the address bar.
+2. Type your ZIP code in the box below 'Local forecast by "City, St" or ZIP code' (which reads "Enter Location...").
+3. Click the "Go" button.
+4. Note the current conditions, Extended Forecast, Detailed Forecast, and Additional Forecasts and Information, as well as the weather and satellite graphics.
