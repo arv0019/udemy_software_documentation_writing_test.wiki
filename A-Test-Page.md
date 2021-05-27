@@ -19,7 +19,7 @@ However, keep these things in mind:
 | column 1, row 1 | column 2, row 1 | column 3, row 1 |
 | column 1, row 2 | column 2, row 2 | column 3, row 3 |
 
-![image](https://github.com/arv0019/udemy_software_documentation_writing_test/blob/main/pencil.png)
+![This is a pencil](https://github.com/arv0019/udemy_software_documentation_writing_test/blob/main/pencil.png)
 
 # Checking Weather Conditions
 ## Using the National Weather Service
