@@ -11,7 +11,14 @@ Instructions are as follows:
 ## Things To Remember
 However, keep these things in mind:
 * Markdown requires space between the Markup language and the plain text.
-* White space is often ignored.
+* White space is sometimes ignored.
+* Tables do not adjust for screen sizes or mobile/tablets.
+
+| col1 | col2 | col3 |
+---| --- | ---
+| column 1, row 1 | column 2, row 1 | column 3, row 1 |
+| column 1, row 2 | column 2, row 2 | column 3, row 3 |
+
 # Checking Weather Conditions
 ## Using the National Weather Service
 To check the weather using the National Weather Service, complete the following steps:
