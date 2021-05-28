@@ -1,15 +1,10 @@
-Anthony Villa
-
-Dallas, TX metro area
-
+# Anthony Villa  
+Dallas, TX metro area  
 [LinkedIn](https://www.linkedin.com/in/arv0019/)
 
-# Employment
-
-**Senior Technical Writer, A. Miller Consulting Services, Inc. (MCS)**
-
-October 2015 to April 2021
-
+# Employment  
+**Senior Technical Writer, A. Miller Consulting Services, Inc. (MCS)**  
+October 2015 to April 2021  
 * Served as lead technical writer and point of contact on a long-term engineering design practices project. I formatted, edited, and tracked the status of approximately 100 documents.
 * Served as lead technical writer on software release notes, assembling content from a team of over 15 Subject Matter Experts (SMEs).
 * Formatted and edited contract and project documentation (e.g., Intent to Tender documents, Scopes of Work, environmental assessments).
@@ -26,20 +21,16 @@ October 2015 to April 2021
 * Volunteered to speak with a technical communication class at the University of North Texas.
 * Laid off in April 2021 due to the COVID-19 pandemic.
 
-**Copy Editor, MPF Research, a division of RealPage**
-
-June 2013 to October 2015
-
+**Copy Editor, MPF Research, a division of RealPage**  
+June 2013 to October 2015  
 * Edited and fact checked text, graphs, and tables for approximately 75 apartment market reports during the first month of every quarter.
 * Assembled, produced, reviewed, and uploaded reports using Microsoft PowerPoint and Adobe Acrobat, then updated the MPF website using Wordpress and HTML.
 
-# Education
-
-* Master of Arts, Professional and Technical Communication
-
+# Education  
+* Master of Arts, Professional and Technical Communication  
   University of North Texas, 2012
-* Bachelor of Arts, English (Composition)
 
+* Bachelor of Arts, English (Composition)  
   University of North Texas, 2010
 
 # Software Experience
