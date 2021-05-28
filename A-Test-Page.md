@@ -1,9 +1,11 @@
 Welcome to the udemy_software_documentation_writing_test wiki!
 # Table of Contents
-1. [Overview](#Overview)
-1. [Instructions](#Instructions)
-1. [Checking Weather Conditions](#Checking-Weather-Conditions)
-1. [Acknowledgement](#Acknowledgement)
+* [Overview](#Overview)
+* [Instructions](#Instructions)
+  * [Things To Remember](#Things-To-Remember)
+* [Checking Weather Conditions](#Checking-Weather-Conditions)
+  * [Using the National Weather Service](Using-the-National-Weather-Service)
+* [Acknowledgement](#Acknowledgement)
 
 # Overview
 Here, you can find example pages.
@@ -19,6 +21,7 @@ However, keep these things in mind:
 * Markdown requires space between the Markup language and the plain text.
 * White space is sometimes ignored.
 * Tables do not adjust for screen sizes or mobile/tablets.
+*There appears to be no way to create multi-level numbered/lettered lists.
 
 | col1 | col2 | col3 |
 ---| --- | ---
