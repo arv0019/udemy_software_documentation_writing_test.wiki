@@ -39,5 +39,15 @@ To check the weather using the National Weather Service, complete the following 
 3. Click the "Go" button.
 4. Note the current conditions, Extended Forecast, Detailed Forecast, and Additional Forecasts and Information, as well as the weather and satellite graphics.
 
+# Making Chicken Parm
+
+To make chicken parm, click the image below to go to Babish's video.
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=ZrR0VbqNdW8">
+         <img src="https://img.youtube.com/vi/ZrR0VbqNdW8/0.jpg" style="width:100%;">
+      </a>
+</div>
+Note that the code here embeds the YouTube thumbnail, so it might not work for all purposes.
+
 # Acknowledgement
 This GitHub wiki was created as part of a Udemy course taught by [Jordan Stanchev](mailto:jordan.stanchev@jpdocu.com).
