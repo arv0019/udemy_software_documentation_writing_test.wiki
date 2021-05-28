@@ -18,10 +18,10 @@ Instructions are as follows:
 1. Publish the asset.
 ## Things To Remember
 However, keep these things in mind:
-* Markdown requires space between the Markup language and the plain text.
+* Markdown **requires** space between the Markup language and the plain text.
 * White space is sometimes ignored.
 * Tables do not adjust for screen sizes or mobile/tablets.
-*There appears to be no way to create multi-level numbered/lettered lists.
+* There appears to be no way to create multi-level numbered/lettered lists.
 
 | col1 | col2 | col3 |
 ---| --- | ---
